@@ -32,4 +32,19 @@ Importance
 * Variable: 3-H_KP*10_           Importance: 0.06
 * Variable: SLat                 Importance: 0.05
 
+## Variation Solar Irradiance 
+features = ["irradiance (W/m^2/nm)", "MagTime","SLat", "3-H_KP*10_"]
 
+_Mean Absolute Error:_  0.3130692862906143  kg/m^3.
+
+_Mean Absolute Percentage Error:_  0.3728600209866717
+
+Score:  0.8328269439644225
+
+Importance
+* Variable: irradiance (W/m^2/nm) Importance: 0.74
+* Variable: MagTime              Importance: 0.1
+* Variable: month                Importance: 0.05
+* Variable: SLat                 Importance: 0.05
+* Variable: 3-H_KP*10_           Importance: 0.05
+* Variable: day                  Importance: 0.02
