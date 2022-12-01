@@ -1,4 +1,7 @@
 ## Models and their scores 
+
+Using R2 score - from SciKitLearn "Best possible score is 1.0 and it can be negative (because the model can be arbitrarily worse). In the general case when the true y is non-constant, a constant model that always predicts the average y disregarding the input features would get a R2 score of 0.0." 
+
 * Standard model 
   * F10.7, Kp Score:  0.7033
 * Solar Variations
@@ -7,7 +10,21 @@
   * Lynman-Alpha Score:  0.8016
   * Mg Core2Wing Score:  0.4628
 * Geomagnetic Variations
-  * Ap 
+  * Ap Score:  0.7031
+  * AE
+  * Sym-H
+
+The Mean Absolute Percentage Error 
+
+* Standard model 
+  * F10.7, Kp _Mean Absolute Percentage Error:_ 0.48
+* Solar Variations
+  * Sunspot number _Mean Absolute Percentage Error:_  0.63
+  * Solar Irradiance _Mean Absolute Percentage Error:_  0.37
+  * Lyman-Alpha _Mean Absolute Percentage Error:_  0.37
+  * Mg Core2Wing _Mean Absolute Percentage Error:_  0.74
+* Geomagnetic Variations
+  * Ap _Mean Absolute Percentage Error:_  0.48
   * AE
   * Sym-H
 
@@ -101,3 +118,16 @@ Importance:
 ## Geomagnetic proxy variations AP
 Features = ["DAILY_F10.7_", "MagTime","SLat", "3-H_AP_nT"]
 
+_Mean Absolute Error:_  0.4215253277924681  kg/m^3.
+
+_Mean Absolute Percentage Error:_  0.4802507293441069
+
+Score:  0.7031068418497248
+
+Importance: 
+* Variable: DAILY_F10.7_         Importance: 0.65
+* Variable: MagTime              Importance: 0.11
+* Variable: month                Importance: 0.1
+* Variable: SLat                 Importance: 0.05
+* Variable: 3-H_AP_nT            Importance: 0.05
+* Variable: day                  Importance: 0.03
