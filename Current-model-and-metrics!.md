@@ -115,7 +115,7 @@ Importance:
 * Variable: 3-H_KP*10_           Importance: 0.05
 * Variable: day                  Importance: 0.03
 
-## Geomagnetic proxy variations AP
+## Geomagnetic proxy variations Ap
 Features = ["DAILY_F10.7_", "MagTime","SLat", "3-H_AP_nT"]
 
 _Mean Absolute Error:_  0.4215253277924681  kg/m^3.
@@ -131,3 +131,7 @@ Importance:
 * Variable: SLat                 Importance: 0.05
 * Variable: 3-H_AP_nT            Importance: 0.05
 * Variable: day                  Importance: 0.03
+
+## Geomagnetic proxy variations AE
+Features = ["DAILY_F10.7_", "MagTime","SLat", "1-M_AE_nT"]
+
