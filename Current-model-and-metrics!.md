@@ -1,3 +1,16 @@
+## Models and their scores 
+*Standard model 
+**F10.7, Kp Score:  0.7033
+*Solar Variations
+**Sunspot number Score:  0.5341
+**Solar Irradiance Score:  0.8328
+**Lynman-Alpha Score:  0.8016
+**Mg Core2Wing Score:  0.4628
+*Geomagnetic Variations
+**Ap 
+**AE
+**Sym-H
+
 ## Standard model used 
 Features = ["DAILY_F10.7_", "MagTime","SLat", "3-H_KP*10_"]
 
@@ -84,3 +97,7 @@ Importance:
 * Variable: SLat                 Importance: 0.05
 * Variable: 3-H_KP*10_           Importance: 0.05
 * Variable: day                  Importance: 0.03
+
+## Geomagnetic proxy variations AP
+Features = ["DAILY_F10.7_", "MagTime","SLat", "3-H_AP_nT"]
+
