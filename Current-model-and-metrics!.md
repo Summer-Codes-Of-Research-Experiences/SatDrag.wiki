@@ -74,3 +74,13 @@ Features = ["mg_index (core to wing ratio (unitless))", "MagTime","SLat", "3-H_K
 _Mean Absolute Error:_  0.6326271834890262  kg/m^3.
 
 _Mean Absolute Percentage Error:_  0.7403309558363677
+
+Score:  0.462849334459951
+
+Importance: 
+* Variable: mg_index (core to wing ratio (unitless)) Importance: 0.72
+* Variable: MagTime              Importance: 0.1
+* Variable: month                Importance: 0.06
+* Variable: SLat                 Importance: 0.05
+* Variable: 3-H_KP*10_           Importance: 0.05
+* Variable: day                  Importance: 0.03
