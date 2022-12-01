@@ -16,6 +16,7 @@ Importance
 * Variable: day                  Importance: 0.03
 
 ## Variation Sunspot number 
+
 Features = ["DAILY_SUNSPOT_NO_", "MagTime","SLat", "3-H_KP*10_"] 
 
 _Mean Absolute Error:_  0.5409148211519249  kg/m^3.
@@ -65,3 +66,11 @@ Importance:
 * Variable: SLat                 Importance: 0.05
 * Variable: 3-H_KP*10_           Importance: 0.05
 * Variable: day                  Importance: 0.02
+
+
+## Solar Variation Mg Core2Wing
+Features = ["mg_index (core to wing ratio (unitless))", "MagTime","SLat", "3-H_KP*10_"]
+
+_Mean Absolute Error:_  0.6326271834890262  kg/m^3.
+
+_Mean Absolute Percentage Error:_  0.7403309558363677
