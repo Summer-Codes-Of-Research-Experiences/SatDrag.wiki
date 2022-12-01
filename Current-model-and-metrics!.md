@@ -11,7 +11,7 @@ Using R2 score - from SciKitLearn "Best possible score is 1.0 and it can be nega
   * Mg Core2Wing Score:  0.4628
 * Geomagnetic Variations
   * Ap Score:  0.7031
-  * AE
+  * AE Score:  0.6741
   * Sym-H
 
 The Mean Absolute Percentage Error 
@@ -25,7 +25,7 @@ The Mean Absolute Percentage Error
   * Mg Core2Wing _Mean Absolute Percentage Error:_  0.74
 * Geomagnetic Variations
   * Ap _Mean Absolute Percentage Error:_  0.48
-  * AE
+  * AE _Mean Absolute Percentage Error:_  0.51
   * Sym-H
 
 ## Standard model used 
@@ -135,3 +135,16 @@ Importance:
 ## Geomagnetic proxy variations AE
 Features = ["DAILY_F10.7_", "MagTime","SLat", "1-M_AE_nT"]
 
+_Mean Absolute Error:_  0.44744237256497577  kg/m^3.
+
+_Mean Absolute Percentage Error:_  0.5129012368826624
+
+Score:  0.6741514575734722
+
+Importance: 
+* Variable: DAILY_F10.7_         Importance: 0.66
+* Variable: MagTime              Importance: 0.11
+* Variable: month                Importance: 0.1
+* Variable: SLat                 Importance: 0.05
+* Variable: day                  Importance: 0.04
+* Variable: 1-M_AE_nT            Importance: 0.03
