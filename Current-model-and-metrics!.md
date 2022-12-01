@@ -12,7 +12,7 @@ Using the R2 score - from SciKitLearn "Best possible score is 1.0 and it can be 
 * Geomagnetic Variations
   * Ap Score:  0.7031
   * AE Score:  0.6741
-  * Sym-H
+  * Sym-H Score:  0.6880
 
 The Mean Absolute Percentage Error 
 
@@ -26,7 +26,7 @@ The Mean Absolute Percentage Error
 * Geomagnetic Variations
   * Ap _Mean Absolute Percentage Error:_  0.48
   * AE _Mean Absolute Percentage Error:_  0.51
-  * Sym-H
+  * Sym-H _Mean Absolute Percentage Error:_  0.50
 
 ## Standard model used 
 Features = ["DAILY_F10.7_", "MagTime","SLat", "3-H_KP*10_"]
@@ -152,4 +152,16 @@ Importance:
 ## Geomagnetic proxy variations Sym-H
 Features = ["DAILY_F10.7_", "MagTime","SLat", "SYM/H_INDEX_nT"]
 
-_
+_Mean Absolute Error:_  0.43405258040051303  kg/m^3.
+
+_Mean Absolute Percentage Error:_  0.4983406407786593
+
+Score:  0.6880645205262559
+
+Importance: 
+* Variable: DAILY_F10.7_         Importance: 0.65
+* Variable: MagTime              Importance: 0.11
+* Variable: month                Importance: 0.1
+* Variable: SYM/H_INDEX_nT       Importance: 0.06
+* Variable: SLat                 Importance: 0.05
+* Variable: day                  Importance: 0.03
