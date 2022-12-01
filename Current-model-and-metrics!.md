@@ -5,7 +5,7 @@ _Mean Absolute Error:_  0.42153405692359686  kg/m^3.
 
 _Mean Absolute Percentage Error:_ 0.48035833029178693
 
-Score:  0.7032938829739246
+Score:  0.7032938829739246 (but this one looks like it captured storms better?)
 
 Importance 
 * Variable: DAILY_F10.7_         Importance: 0.65
