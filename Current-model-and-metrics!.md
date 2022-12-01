@@ -52,3 +52,16 @@ Importance
 ## Variation Solar Lynman-Alpha
 Features = ["SOLAR_LYMAN-ALPHA_W/m^2", "MagTime","SLat", "3-H_KP*10_"]
 
+_Mean Absolute Error:_  0.32949411913590343  kg/m^3.
+
+_Mean Absolute Percentage Error:_  0.36581225421713937
+
+Score:  0.8015940018302746
+
+Importance: 
+* Variable: SOLAR_LYMAN-ALPHA_W/m^2 Importance: 0.72
+* Variable: MagTime              Importance: 0.11
+* Variable: month                Importance: 0.05
+* Variable: SLat                 Importance: 0.05
+* Variable: 3-H_KP*10_           Importance: 0.05
+* Variable: day                  Importance: 0.02
