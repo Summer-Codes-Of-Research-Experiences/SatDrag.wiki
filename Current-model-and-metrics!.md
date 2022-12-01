@@ -1,6 +1,6 @@
 ## Models and their scores 
 
-Using R2 score - from SciKitLearn "Best possible score is 1.0 and it can be negative (because the model can be arbitrarily worse). In the general case when the true y is non-constant, a constant model that always predicts the average y disregarding the input features would get a R2 score of 0.0." 
+Using the R2 score - from SciKitLearn "Best possible score is 1.0 and it can be negative (because the model can be arbitrarily worse). In the general case when the true y is non-constant, a constant model that always predicts the average y disregarding the input features would get an R2 score of 0.0." 
 
 * Standard model 
   * F10.7, Kp Score:  0.7033
@@ -148,3 +148,8 @@ Importance:
 * Variable: SLat                 Importance: 0.05
 * Variable: day                  Importance: 0.04
 * Variable: 1-M_AE_nT            Importance: 0.03
+
+## Geomagnetic proxy variations Sym-H
+Features = ["DAILY_F10.7_", "MagTime","SLat", "SYM/H_INDEX_nT"]
+
+_
