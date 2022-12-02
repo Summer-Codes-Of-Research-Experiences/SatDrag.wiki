@@ -1,6 +1,7 @@
 ## Models and their scores 
 
-Using the R2 score - from SciKitLearn "Best possible score is 1.0 and it can be negative (because the model can be arbitrarily worse). In the general case when the true y is non-constant, a constant model that always predicts the average y disregarding the input features would get an R2 score of 0.0." 
+### Using the R2 score - 
+from SciKitLearn "Best possible score is 1.0 and it can be negative (because the model can be arbitrarily worse). In the general case when the true y is non-constant, a constant model that always predicts the average y disregarding the input features would get an R2 score of 0.0." 
 
 * Standard model 
   * F10.7, Kp Score:  0.7033
@@ -19,7 +20,7 @@ Using the R2 score - from SciKitLearn "Best possible score is 1.0 and it can be 
   * Solar irradiance Geo Ap Score:  0.8329
   * **Solar irradiance Geo Sym-H Score:  0.8480**
 
-The Mean Absolute Percentage Error 
+### The Mean Absolute Percentage Error 
 
 * Standard model 
   * F10.7, Kp _Mean Absolute Percentage Error:_ 0.48
