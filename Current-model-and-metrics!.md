@@ -16,7 +16,7 @@ Using the R2 score - from SciKitLearn "Best possible score is 1.0 and it can be 
 * Other combos 
   * Solar Lyman-Alpha and Geo Ap Score:  0.8015
   * Solar Lyman-Alpha Geo Sym-H Score:  0.8314
-  * Solar irradiance Geo Ap 
+  * Solar irradiance Geo Ap Score:  0.8329
   * **Solar irradiance Geo Sym-H Score:  0.8480**
 
 The Mean Absolute Percentage Error 
@@ -35,7 +35,7 @@ The Mean Absolute Percentage Error
 * Other combos 
   * **Solar Lyman-Alpha and Geo Ap _Mean Absolute Percentage Error:_  0.37**
   * Solar Lyman-Alpha Geo Sym-H _Mean Absolute Percentage Error:_  0.39
-  * Soar Irradiance Geo Ap 
+  * **Soar Irradiance Geo Ap _Mean Absolute Percentage Error:_  0.37**
   * **Solar Irradiance Geo Sym-H _Mean Absolute Percentage Error:_  0.37**
 
 ## Standard model used 
@@ -209,6 +209,23 @@ Variable: SYM/H_INDEX_nT       Importance: 0.06
 Variable: month                Importance: 0.05
 Variable: SLat                 Importance: 0.05
 Variable: day                  Importance: 0.02
+
+## Solar irradiance Geo Ap
+Features = ["irradiance (W/m^2/nm)", "MagTime","SLat", "3-H_AP_nT"] 
+
+_Mean Absolute Error:_  0.313037012665799  kg/m^3.
+
+_Mean Absolute Percentage Error:_  0.3727527646069353
+
+Score:  0.8329013073059134
+
+Importance: 
+* Variable: irradiance (W/m^2/nm) Importance: 0.74
+* Variable: MagTime              Importance: 0.1
+* Variable: month                Importance: 0.05
+* Variable: SLat                 Importance: 0.05
+* Variable: 3-H_AP_nT            Importance: 0.05
+* Variable: day                  Importance: 0.02
 
 ## Solar irradiance Geo Sym-H
 Features = ["irradiance (W/m^2/nm)", "MagTime","SLat", "SYM/H_INDEX_nT"]
