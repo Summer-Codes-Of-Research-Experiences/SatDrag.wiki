@@ -13,6 +13,9 @@ Using the R2 score - from SciKitLearn "Best possible score is 1.0 and it can be 
   * Ap Score:  0.7031
   * AE Score:  0.6741
   * Sym-H Score:  0.6880
+* Other combos 
+  * Solar Lyman-Alpha and Geo Ap Score:  0.8015
+  * Solar Lyman-Alpha Geo Sym-H
 
 The Mean Absolute Percentage Error 
 
@@ -27,6 +30,9 @@ The Mean Absolute Percentage Error
   * Ap _Mean Absolute Percentage Error:_  0.48
   * AE _Mean Absolute Percentage Error:_  0.51
   * Sym-H _Mean Absolute Percentage Error:_  0.50
+* Other combos 
+  * Solar Lyman-Alpha and Geo Ap _Mean Absolute Percentage Error:_  0.37
+  * Solar Lyman-Alpha Geo Sym-H
 
 ## Standard model used 
 Features = ["DAILY_F10.7_", "MagTime","SLat", "3-H_KP*10_"]
@@ -165,3 +171,23 @@ Importance:
 * Variable: SYM/H_INDEX_nT       Importance: 0.06
 * Variable: SLat                 Importance: 0.05
 * Variable: day                  Importance: 0.03
+
+## Solar Lyman-Alpha and Geo Ap
+Features = ["SOLAR_LYMAN-ALPHA_W/m^2", "MagTime","SLat", "3-H_AP_nT"]
+
+_Mean Absolute Error:_  0.3295824415707225  kg/m^3.
+
+_Mean Absolute Percentage Error:_  0.36601025680803195
+
+Score:  0.8015365183609222
+
+Importance
+* Variable: SOLAR_LYMAN-ALPHA_W/m^2 Importance: 0.72
+* Variable: MagTime              Importance: 0.11
+* Variable: month                Importance: 0.05
+* Variable: SLat                 Importance: 0.05
+* Variable: 3-H_AP_nT            Importance: 0.05
+* Variable: day                  Importance: 0.02
+
+## Solar Lyman-Alpha Geo Sym-H
+features = ["SOLAR_LYMAN-ALPHA_W/m^2", "MagTime","SLat", "SYM/H_INDEX_nT"]
