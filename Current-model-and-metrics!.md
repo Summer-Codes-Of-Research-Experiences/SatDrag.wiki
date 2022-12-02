@@ -16,6 +16,8 @@ Using the R2 score - from SciKitLearn "Best possible score is 1.0 and it can be 
 * Other combos 
   * Solar Lyman-Alpha and Geo Ap Score:  0.8015
   * Solar Lyman-Alpha Geo Sym-H Score:  0.8314
+  * Solar irradiance Geo Ap 
+  * **Solar irradiance Geo Sym-H Score:  0.8480**
 
 The Mean Absolute Percentage Error 
 
@@ -23,16 +25,18 @@ The Mean Absolute Percentage Error
   * F10.7, Kp _Mean Absolute Percentage Error:_ 0.48
 * Solar Variations
   * Sunspot number _Mean Absolute Percentage Error:_  0.63
-  * Solar Irradiance _Mean Absolute Percentage Error:_  0.37
-  * Lyman-Alpha _Mean Absolute Percentage Error:_  0.37
+  * **Solar Irradiance _Mean Absolute Percentage Error:_  0.37**
+  * **Lyman-Alpha _Mean Absolute Percentage Error:_  0.37**
   * Mg Core2Wing _Mean Absolute Percentage Error:_  0.74
 * Geomagnetic Variations
   * Ap _Mean Absolute Percentage Error:_  0.48
   * AE _Mean Absolute Percentage Error:_  0.51
   * Sym-H _Mean Absolute Percentage Error:_  0.50
 * Other combos 
-  * Solar Lyman-Alpha and Geo Ap _Mean Absolute Percentage Error:_  0.37
+  * **Solar Lyman-Alpha and Geo Ap _Mean Absolute Percentage Error:_  0.37**
   * Solar Lyman-Alpha Geo Sym-H _Mean Absolute Percentage Error:_  0.39
+  * Soar Irradiance Geo Ap 
+  * **Solar Irradiance Geo Sym-H _Mean Absolute Percentage Error:_  0.37**
 
 ## Standard model used 
 Features = ["DAILY_F10.7_", "MagTime","SLat", "3-H_KP*10_"]
@@ -206,7 +210,19 @@ Variable: month                Importance: 0.05
 Variable: SLat                 Importance: 0.05
 Variable: day                  Importance: 0.02
 
-## ## Solar irradiance Geo Sym-H
+## Solar irradiance Geo Sym-H
 Features = ["irradiance (W/m^2/nm)", "MagTime","SLat", "SYM/H_INDEX_nT"]
 
-_
+_Mean Absolute Error:_  0.3112597114476965  kg/m^3.
+
+_Mean Absolute Percentage Error:_  0.37376204167103605
+
+Score:  0.8479718758417708
+
+Importance: 
+* Variable: irradiance (W/m^2/nm) Importance: 0.74
+* Variable: MagTime              Importance: 0.1
+* Variable: SYM/H_INDEX_nT       Importance: 0.06
+* Variable: month                Importance: 0.04
+* Variable: SLat                 Importance: 0.04
+* Variable: day                  Importance: 0.02
